@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "aqar": {
+      "type": "http",
+      "url": "https://mcp.aqar.fm/mcp"
+    }
+  }
+}

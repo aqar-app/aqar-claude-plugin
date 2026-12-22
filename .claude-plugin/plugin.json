@@ -1,0 +1,16 @@
+{
+  "name": "aqar",
+  "displayName": "Aqar",
+  "version": "1.0.0",
+  "description": "Search Saudi property listings and real estate projects on Aqar in Arabic or English: apartments, villas, land, offices and more for rent or sale, with full details and city and district lookup. Requires signing in with an Aqar account.",
+  "author": { "name": "Aqar App Company", "url": "https://sa.aqar.fm" },
+  "homepage": "https://sa.aqar.fm",
+  "icon": "./.claude-plugin/icon.png",
+  "privacyPolicyUrl": "https://help.aqar.fm/en/articles/17446960-aqar-connector-for-claude-privacy-notice",
+  "termsOfServiceUrl": "https://help.aqar.fm/en/articles/8804175-platform-terms-and-conditions",
+  "supportUrl": "https://help.aqar.fm/en/",
+  "documentationUrl": "https://mcp.aqar.fm/",
+  "repository": "https://github.com/aqar-app/aqar-claude-plugin",
+  "license": "MIT",
+  "keywords": ["real-estate", "saudi-arabia", "rent", "buy", "property"]
+}
