@@ -37,9 +37,10 @@ authenticate. Then ask, for example:
 - Look up Al Malqa district in Riyadh
 - Show the details of https://sa.aqar.fm/ad/6847107
 
-Results are text with links to sa.aqar.fm. Daily rentals aren't included, and phone numbers aren't
-returned. To contact an advertiser or developer, arrange a viewing or pay, follow the link to
-sa.aqar.fm.
+In apps that support it, such as Claude on the web, listing searches show as cards with photos that
+open the listing on sa.aqar.fm. Everything else, including projects and listing details, is text
+with links to sa.aqar.fm. Daily rentals aren't included, and phone numbers aren't returned. To
+contact an advertiser or developer, arrange a viewing or pay, follow the link to sa.aqar.fm.
 
 You can disconnect Claude at any time from Aqar's
 [connected apps page](https://sa.aqar.fm/api/oauth/apps).
