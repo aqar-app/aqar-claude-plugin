@@ -67,9 +67,14 @@ offer to look up a district by name.
 
 ## Present results
 
-Results come back as data, with no cards or photos shown to the user. Give a short list: the
-number of matches when `total_matches` is present, then a few results with price (and the rent
-period), bedrooms, area and district when they are present.
+In apps such as Claude on the web, `search_properties` results show to the user as cards with photos.
+The tool's answer doesn't say whether they did. When you know you are in such an app, don't repeat
+every card in text: give the number of matches when `total_matches` is present, then point out the few
+results that fit best and why.
+
+In Claude Code, or when you aren't sure, write the results out: the number of matches when
+`total_matches` is present, then a few results with price (and the rent period), bedrooms, area and
+district when they are present. Always do this for projects and details, which have no cards.
 
 Link every listing or project you mention with the `url` the tool returned, unchanged. Don't invent
 details, photos or availability that the tools didn't return.
